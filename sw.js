@@ -1,5 +1,6 @@
-/* Buzz Coach offline cache. Relative URLs keep this working under a subpath. */
-const CACHE = "buzz-coach-v1";
+/* Buzz Coach v1.1. A new cache name drops the v1.0 bundle so phones
+ * don't keep playing the old script after this update. */
+const CACHE = "buzz-coach-v1.1";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(self.skipWaiting());
