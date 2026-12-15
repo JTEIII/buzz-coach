@@ -1,6 +1,6 @@
-/* Buzz Coach v1.1. A new cache name drops the v1.0 bundle so phones
- * don't keep playing the old script after this update. */
-const CACHE = "buzz-coach-v1.1";
+/* Buzz Coach v1.2. A new cache name drops older bundles so phones
+ * don't keep playing a stale script after this update. */
+const CACHE = "buzz-coach-v1.2";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(self.skipWaiting());
